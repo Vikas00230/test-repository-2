@@ -1,0 +1,20 @@
+{
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://wpackagist.org"
+    },
+    {
+      "type": "composer",
+      "url": "https://connect.advancedcustomfields.com"
+    }
+  ],
+  "require": {
+    "wpengine/advanced-custom-fields-pro": "6.5.0.1",
+    "wpackagist-plugin/wp-graphql": "1.19.0",
+    "wpackagist-plugin/wpgraphql-acf": "2.0.0",
+    "wpackagist-plugin/wp-stateless": "3.4.1",
+    "wpackagist-plugin/folders": "3.1.4",
+    "wpackagist-plugin/heroic-glossary": "1.2.5"
+  }
+}
