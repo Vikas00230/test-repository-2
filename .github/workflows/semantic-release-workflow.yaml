@@ -62,7 +62,7 @@ jobs:
         run: |
           git fetch origin main dev
           git checkout dev
-          git merge --squash origin/main || true
+          git merge --no-commit origin/main || true
           git checkout --theirs . || true
           git add .
           git commit --allow-empty -m "chore: sync main → dev (squash merge) [skip ci]"
